@@ -1,16 +1,43 @@
 # Development
 
-## Building from Source
+## Building the Project
 
-- Clone: `git clone https://github.com/NotKeira/usbwatch-rs.git`
-- Build: `cargo build --release`
+Ensure you have Rust 1.56+ installed. Clone the repository and run:
+
+```sh
+cargo build --release
+```
 
 ## Running Tests
 
-- `cargo test`
+Run all tests with:
+
+```sh
+cargo test
+```
 
 ## Contributing
 
-- Fork and create a feature branch
-- Use conventional commit messages
-- Run `cargo clippy` and `cargo test` before submitting PRs
+- Fork the repository
+- Create a feature branch
+- Submit a pull request
+- Follow the code style and commit guidelines
+
+## Advanced Development
+
+- Cross-platform event handling (Linux, Windows)
+- Async integration with `tokio`
+- Add new device filters or event types
+- Extend CLI with custom subcommands
+
+## Debugging
+
+- Use `RUST_LOG=debug` for verbose output
+- Platform-specific troubleshooting in [FAQ & Troubleshooting](FAQ‐Troubleshooting)
+
+---
+
+## Navigation
+
+- [← Previous: Library API](Library-API)
+- [Next: FAQ & Troubleshooting →](FAQ‐Troubleshooting)

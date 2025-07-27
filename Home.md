@@ -16,9 +16,16 @@ USBWatch is a cross-platform USB device monitoring tool and Rust library. It pro
 
 ## Quick Links
 
-- [Installation](../Installation)
-- [Usage](../Usage)
-- [Library API](../Library-API)
-- [Development](../Development)
-- [FAQ & Troubleshooting](../FAQ-Troubleshooting)
-- [Changelog](../Changelog)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Library API](Library-API)
+- [Development](Development)
+- [FAQ & Troubleshooting](FAQ‐Troubleshooting)
+- [Changelog](Changelog)
+
+---
+
+## Navigation
+
+- [← Previous: Changelog](Changelog)
+- [Next: Installation →](Installation)
