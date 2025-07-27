@@ -1,18 +1,19 @@
 # Installation
 
-## Linux
+## Recommended: Cargo Install
 
-- Install Rust: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
+- Install CLI: `cargo install usbwatch-rs`
+- Add as library: `cargo add usbwatch-rs`
+
+## Manual Installation
+
 - Build: `cargo build --release`
-- Install: `sudo ./target/release/usbwatch install`
-- Manual: Copy binary to `/usr/local/bin/` and set permissions
+- Copy binary to system path and set permissions
 
-## Windows
+## Platform Notes
 
-- Install Rust from [rustup.rs](https://rustup.rs/)
-- Build: `cargo build --release`
-- Install: Run `usbwatch.exe install` as Administrator
-- Manual: Copy binary to `C:\Program Files\usbwatch\` and add to PATH
+- Linux, Windows, macOS supported
+- Binary: `/usr/local/bin/usbwatch` (Linux/macOS), `C:\Program Files\usbwatch\usbwatch.exe` (Windows)
 
 ## Troubleshooting
 

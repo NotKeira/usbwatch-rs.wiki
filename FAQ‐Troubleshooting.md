@@ -21,21 +21,47 @@ Use the library API to filter events by vendor ID, product ID, or device class. 
 - Ensure you have administrator privileges
 - Check Device Manager for device status
 
-## Troubleshooting Steps
+# FAQ & Troubleshooting
 
-- Enable debug logging: `RUST_LOG=debug usbwatch-rs ...`
-- Check platform-specific documentation
-- Review [Development](Development) for build and test instructions
+## Q: How do I install usbwatch-rs?
 
-## Advanced Troubleshooting
+See [Installation](Installation). You can use:
 
-- Debug async event handling with `tokio-console`
-- Use platform-specific tools (e.g., `udevadm` on Linux, Device Manager on Windows)
-- Report issues with detailed logs and system information
+```bash
+cargo install usbwatch-rs
+# or add to your Cargo.toml
+cargo add usbwatch-rs
+```
 
----
+## Q: What platforms are supported?
 
-## Navigation
+- Linux (udev)
+- Windows (WinAPI)
+- macOS (IOKit)
 
-- [← Previous: Development](Development)
-- [Next: Changelog →](Changelog)
+## Q: How do I use the library?
+
+See [Library API](Library-API).
+
+## Q: Why is colored output not working?
+
+- Make sure your terminal supports ANSI colors.
+- The CLI uses the `colored` crate and detects color support with `atty`.
+- Some terminals may require explicit enabling of color.
+
+## Q: How do I get platform-specific device handles?
+
+- Use the `AsDeviceHandle` trait on `UsbDeviceInfo`.
+- See crate documentation for details.
+
+## Q: How do I run tests?
+
+Run:
+
+```bash
+cargo test
+```
+
+## Q: Where can I find more examples?
+
+See [Usage](Usage).

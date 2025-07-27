@@ -2,7 +2,11 @@
 
 ## Getting Started
 
-Add `usbwatch-rs` as a dependency in your `Cargo.toml`.
+Add `usbwatch-rs` to your project:
+
+```bash
+cargo add usbwatch-rs
+```
 
 ## Example: Monitor USB Events
 
@@ -34,6 +38,10 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                 if let Some(path) = interface_path {
                     println!("Interface path: {}", path);
                 }
+            }
+            #[cfg(target_os = "macos")]
+            usbwatch_rs::DeviceHandle::Macos { device_id } => {
+                println!("macOS device ID: {}", device_id);
             }
             _ => println!("No platform-specific handle available"),
         }

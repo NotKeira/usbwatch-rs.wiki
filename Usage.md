@@ -23,6 +23,7 @@ usbwatch --logfile usb-events.log
 Install the tool:
 
 ```bash
+cargo install usbwatch-rs
 usbwatch install
 ```
 
@@ -32,9 +33,15 @@ Uninstall the tool:
 usbwatch uninstall
 ```
 
+Add as a library:
+
+```bash
+cargo add usbwatch-rs
+```
+
 ## Output Formats
 
-- Plain text (default)
+- Plain text (default, colored if supported)
 - JSON (`--json`)
 
 ## Example Output
@@ -42,7 +49,7 @@ usbwatch uninstall
 Plain text:
 
 ```
-[2025-07-27 10:30:15 UTC] CONNECTED - SanDisk Ultra USB 3.0 (VID: 0781, PID: 5583) Serial: 4C530001234567891234
+🔌 Linux 6.1.0-37-amd64 xhci-hcd xHCI Host Controller | VID: 1d6b PID: 0003 | Serial: 0000:0b:00.0 | Event: Connected | 2025-07-27 23:32:59.715578588 UTC
 ```
 
 JSON:

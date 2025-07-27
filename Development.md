@@ -13,15 +13,31 @@ cargo build --release
 Run all tests with:
 
 ```sh
-cargo test
+## Development
 ```
+
+## Building the Project
 
 ## Contributing
 
-- Fork the repository
-- Create a feature branch
-- Submit a pull request
-- Follow the code style and commit guidelines
+Ensure you have Rust 1.56+ installed. Clone the repository and run:
+
+```sh
+cargo build --release
+```
+
+## Advanced Development
+
+## Running Tests
+
+- Cross-platform event handling (Linux, Windows)
+  Run all tests with:
+
+```sh
+cargo test
+```
+
+## Debugging
 
 ## Advanced Development
 
@@ -30,12 +46,21 @@ cargo test
 - Add new device filters or event types
 - Extend CLI with custom subcommands
 
+## Contributing
+
+Fork the repository
+Create a feature branch
+Submit a pull request
+Follow the code style and commit guidelines
+
+## Navigation
+
 ## Debugging
 
 - Use `RUST_LOG=debug` for verbose output
 - Platform-specific troubleshooting in [FAQ & Troubleshooting](FAQ‐Troubleshooting)
 
----
+- [Next: FAQ & Troubleshooting →](FAQ‐Troubleshooting)
 
 ## Navigation
 

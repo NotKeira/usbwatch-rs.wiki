@@ -6,15 +6,21 @@ All notable changes to this project are documented here. This project adheres to
 
 ### Added
 
-- Platform-specific device handles (Linux, Windows)
+- macOS support (IOKit, core-foundation, io-kit-sys, objc)
+- Platform-specific device handles (Linux, Windows, macOS)
 - Enhanced library API for dual binary/library usage
 - Module-level documentation and CLI option clarifications
 - Crate-level documentation for device handles
+- Colored output (uses `colored` crate)
+- CLI color detection improvements (uses `atty`)
+- Integration tests for USBWatcher
+- Advanced CI with matrix builds and caching
 
 ### Changed
 
 - Documentation and API enhancements
 - Streamlined README and referenced INSTALL.md
+- Documentation updates for install/library usage, platform support, CLI options
 
 ### Fixed
 
