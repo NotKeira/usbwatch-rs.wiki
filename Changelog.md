@@ -2,6 +2,26 @@
 
 All notable changes to this project are documented here. This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.4.9] - 2025-08-04
+
+### Added
+
+- Improved Unicode support for Windows device names with international characters
+- Enhanced macOS device information extraction with better IOKit integration
+- Optimised Linux file I/O operations using async/await
+
+### Changed
+
+- Windows implementation now uses UTF-16 APIs for proper character encoding
+- Linux implementation converted to async file operations for better performance
+- macOS implementation enhanced with improved device enumeration
+
+### Fixed
+
+- Fixed garbled text issues for devices with non-ASCII names on Windows
+- Resolved async/await compilation issues in Linux implementation
+- Improved error handling across all platform implementations
+
 ## [0.3.0] - 2025-07-27
 
 ### Added

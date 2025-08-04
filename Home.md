@@ -9,12 +9,15 @@ USBWatch is a cross-platform USB device monitoring tool and Rust library. It pro
 ## Key Features
 
 - Cross-platform support (Linux, Windows, macOS)
-- Real-time USB event monitoring
-- Colored CLI output
+- Real-time USB event monitoring with optimised async I/O
+- Unicode support for international device names (Chinese, Japanese, etc.)
+- Coloured CLI output
 - Multiple output formats (plain text, JSON)
 - File logging
 - Library API for Rust projects
 - Easy install via `cargo install usbwatch-rs` or `cargo add usbwatch-rs`
+- Enhanced performance with async operations
+- Proper character encoding for all languages
 
 ## Quick Links
 
